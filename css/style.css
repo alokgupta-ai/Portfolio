@@ -1,0 +1,51 @@
+:root{--bg:#F6F5F2;--surface:#FFFFFF;--ink:#1E2124;--muted:#5E656B;--line:#DAD8D2;--accent:#2F6F6B;--accent-ink:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--bg:#16181A;--surface:#1F2225;--ink:#ECEBE7;--muted:#A3A9AE;--line:#33373B;--accent:#6FB8B2;--accent-ink:#16181A}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Work Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--surface);padding:8px 12px;z-index:10}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font:600 1.25rem "Newsreader",serif;color:var(--ink);text-decoration:none}
+.nav nav{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+.nav nav a{color:var(--muted);text-decoration:none;font-size:.95rem;white-space:nowrap;padding:6px 0}
+.nav nav a:hover{color:var(--ink)}
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+h2{font-size:2.1rem;margin-bottom:12px}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 32px}
+.hero{padding:88px 0}
+.hero .wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,7vw,5rem);letter-spacing:-.02em}
+.hero .role{font-size:1.25rem;margin:18px 0 0;max-width:30ch}
+.hero .lead{color:var(--muted);max-width:54ch;margin:18px 0 30px}
+.photo{aspect-ratio:4/5;border:1px solid var(--line);border-radius:6px;background:var(--surface);display:grid;place-items:center;color:var(--muted);font:600 4rem "Newsreader",serif;text-align:center}
+.photo small{display:block;font:400 .9rem "Work Sans",sans-serif;margin-top:8px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:4px;border:1px solid var(--accent);text-decoration:none;font-weight:500;color:var(--accent);transition:background .2s}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn:hover{background:var(--accent);color:var(--accent-ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.cell{border-top:2px solid var(--ink);padding-top:14px}
+.cell h3{font-size:1.25rem;margin-bottom:6px}.cell p{margin:0;color:var(--muted)}
+.card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:28px;color:var(--ink);text-decoration:none;transition:border-color .2s,box-shadow .2s}
+a.card:hover{border-color:var(--accent);box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.card h3{font-size:1.5rem;margin:6px 0 10px}.card p{margin:0 0 12px;max-width:62ch}
+.tag{color:var(--muted);font-size:.9rem}.go{color:var(--accent);font-weight:500}
+.card.empty{background:transparent;border-style:dashed;color:var(--muted)}
+.stack{display:grid;gap:18px}
+.rail{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin:24px 0 8px}
+.rail i{height:10px;border-radius:2px;background:var(--line)}.rail i.on{background:var(--accent)}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.list .st{color:var(--muted);white-space:nowrap}.list .st.on{color:var(--accent);font-weight:500}
+.note{color:var(--muted);font-size:.95rem;margin-top:16px}
+footer{padding:36px 0;color:var(--muted);font-size:.95rem}
+.back{display:inline-block;margin:32px 0 8px}
+.detail h1{font-size:clamp(2rem,5vw,3.2rem);margin:10px 0 16px;max-width:20ch}
+.detail h2{font-size:1.6rem;margin:44px 0 12px}.detail p,.detail ul{max-width:66ch}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.photo{max-width:260px}section{padding:56px 0}.hero{padding:56px 0}}
