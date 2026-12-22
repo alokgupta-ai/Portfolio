@@ -1,0 +1,9 @@
+[33m5c2b89d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Initial portfolio website upload
+ README.md                    | 29 [32m+++++++++++++++++++++++[m[31m--[m
+ case-studies/ethossutra.html | 39 [32m+++++++++++++++++++++++++++++++++[m
+ css/style.css                | 51 [32m++++++++++++++++++++++++++++++++++++++++++++[m
+ favicon.svg                  |  1 [32m+[m
+ index.html                   | 50 [32m+++++++++++++++++++++++++++++++++++++++++++[m
+ js/content.js                | 10 [32m+++++++++[m
+ js/main.js                   | 10 [32m+++++++++[m
+ 7 files changed, 188 insertions(+), 2 deletions(-)
