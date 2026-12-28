@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Risk Assessment & Control Register | Northstar Global Bank</title>
+<style>
+:root{--ink:#17243a;--muted:#63718a;--line:#e2e8f0;--blue:#2457a7;--pale:#f4f7fb;--navy:#101d32}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+header{background:var(--navy);color:#fff;padding:64px max(7%,calc((100% - 1120px)/2))}
+header .eyebrow{color:#9dbce9;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.1;max-width:800px;margin:16px 0}
+header p{max-width:700px;color:#d1dbea;font-size:17px}
+main{max-width:1120px;margin:auto;padding:44px 24px 80px}
+section{margin:0 0 48px}.kicker{color:var(--blue);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:800}
+h2{font-size:27px;margin:7px 0 14px}h3{font-size:18px;margin-bottom:8px}
+p{color:#526078}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--pale);border:1px solid var(--line);padding:20px;border-radius:12px}
+.card strong{display:block;font-size:24px;color:var(--blue)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:18px 0}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#edf2f8;color:#263b5c;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+tr:last-child td{border-bottom:0}
+.risk{font-weight:700;color:#9b3d27}.note{background:#fff8e9;border-left:4px solid #d59b34;padding:16px 18px;border-radius:4px}
+.control{border:1px solid var(--line);border-radius:12px;padding:20px;margin:14px 0}
+.control p{margin:5px 0}.tag{display:inline-block;background:#eaf0fa;color:#2457a7;padding:3px 9px;border-radius:20px;font-size:12px;font-weight:700}
+footer{background:var(--navy);color:#d1dbea;padding:25px max(7%,calc((100% - 1120px)/2));font-size:13px}
+a{color:var(--blue);font-weight:700;text-decoration:none}a:hover{text-decoration:underline}
+.back{display:inline-block;margin-top:18px;color:#fff}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Northstar Global Bank · Project 01 · Deliverable 04</div>
+<h1>AI Risk Assessment & Control Register</h1>
+<p>Translating enterprise AI risks into measurable controls, accountable ownership, monitoring indicators and independent assurance.</p>
+<a class="back" href="../index.html">← Back to Project Overview</a>
+</header>
+<main>
+<section>
+<div class="kicker">Executive overview</div>
+<h2>From risk identification to control assurance</h2>
+<p>This framework establishes a practical approach to identifying AI risk events, assigning control ownership, collecting evidence and escalating unacceptable residual risk across four illustrative banking AI systems.</p>
+<div class="grid">
+<div class="card"><strong>12</strong>Illustrative risk scenarios</div>
+<div class="card"><strong>4</strong>Banking AI use cases</div>
+<div class="card"><strong>3</strong>Control response types</div>
+<div class="card"><strong>6</strong>Assurance and implementation phases</div>
+</div>
+</section>
+<section>
+<div class="kicker">01 · Risk register</div>
+<h2>Enterprise AI risk landscape</h2>
+<p>Inherent scores reflect illustrative likelihood × impact ratings before controls. They are separate from the six-dimension enterprise AI risk classification in Deliverable 03.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>ID</th><th>AI system</th><th>Risk event</th><th>Inherent score</th></tr></thead>
+<tbody>
+<tr><td>CR-01</td><td>Credit assessment</td><td>Discriminatory outcomes</td><td class="risk">20 / High</td></tr>
+<tr><td>CR-02</td><td>Credit assessment</td><td>Model drift</td><td>16 / High</td></tr>
+<tr><td>CR-03</td><td>Credit assessment</td><td>Insufficient explainability</td><td>16 / High</td></tr>
+<tr><td>CR-04</td><td>Credit assessment</td><td>Data quality and provenance</td><td class="risk">20 / High</td></tr>
+<tr><td>CR-05</td><td>Customer GenAI</td><td>Hallucinated guidance</td><td>16 / High</td></tr>
+<tr><td>CR-06</td><td>Customer GenAI</td><td>Prompt injection</td><td class="risk">20 / High</td></tr>
+<tr><td>CR-07</td><td>Customer GenAI</td><td>Confidential data leakage</td><td class="risk">20 / High</td></tr>
+<tr><td>CR-08</td><td>Employee copilots</td><td>Unauthorised AI tool usage</td><td>16 / High</td></tr>
+<tr><td>CR-09</td><td>Employee copilots</td><td>Employee over-reliance</td><td>12 / Moderate</td></tr>
+<tr><td>CR-10</td><td>Fraud detection</td><td>False positives</td><td>16 / High</td></tr>
+<tr><td>CR-11</td><td>Fraud detection</td><td>False negatives</td><td class="risk">20 / High</td></tr>
+<tr><td>CR-12</td><td>Fraud detection</td><td>Adversarial evasion</td><td class="risk">20 / High</td></tr>
+</tbody></table></div>
+</section>
+<section>
+<div class="kicker">02 · Control architecture</div>
+<h2>Prevent, detect and correct</h2>
+<div class="grid">
+<div class="card"><span class="tag">Preventive</span><h3>Reduce the likelihood</h3><p>Data validation, access restrictions, fairness assessments, approved tools and secure design.</p></div>
+<div class="card"><span class="tag">Detective</span><h3>Identify emerging issues</h3><p>Performance monitoring, fairness testing, DLP alerts, adversarial testing and control reviews.</p></div>
+<div class="card"><span class="tag">Corrective</span><h3>Contain and remediate</h3><p>Rollback, suspension, incident response, human escalation and documented remediation.</p></div>
+</div>
+</section>
+<section>
+<div class="kicker">03 · Ownership and evidence</div>
+<h2>Accountability must be demonstrable</h2>
+<div class="control"><h3>Model Risk Management</h3><p>Owns independent validation, fairness review, model drift oversight and explainability assurance.</p><p><b>Evidence:</b> Validation reports, fairness assessments and monitoring records.</p></div>
+<div class="control"><h3>Cybersecurity and Information Security</h3><p>Owns security testing, prompt-injection protections, data-loss prevention and incident response.</p><p><b>Evidence:</b> Security test reports, DLP alerts and incident records.</p></div>
+<div class="control"><h3>Business and AI Product Owners</h3><p>Own use-case risk, operational controls, human oversight and remediation.</p><p><b>Evidence:</b> Approval records, operational reviews and escalation logs.</p></div>
+<div class="control"><h3>AI Governance Office</h3><p>Consolidates risk reporting, monitors exceptions and escalates material governance concerns.</p><p><b>Evidence:</b> Risk register, committee packs and remediation tracker.</p></div>
+</section>
+<section>
+<div class="kicker">04 · Key risk indicators</div>
+<h2>Monitoring and escalation triggers</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Indicator</th><th>Illustrative trigger</th><th>Governance response</th></tr></thead>
+<tbody>
+<tr><td>Model performance drift</td><td>More than 5% deterioration against baseline</td><td>Model Risk review</td></tr>
+<tr><td>Fairness deviation</td><td>Approved threshold breached</td><td>Independent assessment</td></tr>
+<tr><td>GenAI factual accuracy</td><td>Below approved minimum</td><td>Restrict or suspend capability</td></tr>
+<tr><td>Data leakage</td><td>Any confirmed material exposure</td><td>Immediate incident escalation</td></tr>
+<tr><td>Fraud detection effectiveness</td><td>Material deterioration against baseline</td><td>Fraud Risk investigation</td></tr>
+<tr><td>Critical control completion</td><td>Control overdue</td><td>Escalate to accountable owner</td></tr>
+</tbody></table></div>
+<div class="note"><b>Important:</b> These are illustrative design thresholds, not regulatory requirements. A real institution must calibrate them to approved risk appetite and operational baselines.</div>
+</section>
+<section>
+<div class="kicker">05 · Control assurance</div>
+<h2>Test whether controls actually work</h2>
+<div class="grid">
+<div class="card"><h3>Design effectiveness</h3><p>Does the control address the risk? Is it measurable? Is ownership clear?</p></div>
+<div class="card"><h3>Operating effectiveness</h3><p>Was it performed consistently? Is evidence reliable? Were exceptions resolved?</p></div>
+<div class="card"><h3>Remediation</h3><p>Assign an owner, target date, compensating measures and escalation route for failed controls.</p></div>
+</div>
+<p><b>Test outcomes:</b> Effective · Partially Effective · Ineffective · Not Tested.</p>
+</section>
+<section>
+<div class="kicker">06 · Implementation</div>
+<h2>Operationalisation roadmap</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Phase</th><th>Activity</th><th>Output</th></tr></thead>
+<tbody>
+<tr><td>01</td><td>Identify and document risks</td><td>Enterprise risk register</td></tr>
+<tr><td>02</td><td>Assign accountable owners</td><td>Ownership matrix</td></tr>
+<tr><td>03</td><td>Implement control activities</td><td>Control library</td></tr>
+<tr><td>04</td><td>Establish monitoring and evidence</td><td>KRI dashboard</td></tr>
+<tr><td>05</td><td>Test control effectiveness</td><td>Assurance reports</td></tr>
+<tr><td>06</td><td>Remediate and report</td><td>Governance reporting pack</td></tr>
+</tbody></table></div>
+</section>
+<section>
+<div class="kicker">Standards alignment</div>
+<h2>Reference foundations</h2>
+<p>NIST AI Risk Management Framework · ISO/IEC 42001 · OECD AI Principles · Applicable data protection, financial services, consumer protection and AI regulations in relevant jurisdictions.</p>
+<p><b>Scope note:</b> Northstar Global Bank is fictional. Risk ratings and thresholds are illustrative assumptions. This framework is not legal advice or a compliance certification.</p>
+<a href="../index.html">← Return to Northstar Global Bank project</a>
+</section>
+</main>
+<footer>Northstar Global Bank · Illustrative AI Governance Consulting Case Study · Deliverable 04</footer>
+</body>
+</html>

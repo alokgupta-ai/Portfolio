@@ -1,0 +1,166 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enterprise AI Governance Dashboard | Northstar Global Bank</title>
+<style>
+:root{--navy:#101d32;--ink:#1b2940;--muted:#68758a;--blue:#315da5;--line:#e3e8f0;--bg:#f5f7fb;--red:#a94343;--amber:#a16b1e;--green:#28734f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);line-height:1.55}
+header{background:var(--navy);color:white;padding:42px max(5%,calc((100% - 1220px)/2))}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;color:#a9c4ec;font-weight:800}
+h1{font-size:clamp(30px,4vw,43px);margin:12px 0 8px}
+header p{color:#d0dbea;max-width:760px;margin:0}
+.back{display:inline-block;color:white;text-decoration:none;font-weight:700;margin-top:18px}
+main{max-width:1220px;margin:auto;padding:30px 22px 70px}
+.topline{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.topline small{color:var(--muted)}
+.disclaimer{background:#fff8e9;border:1px solid #f0dfb9;border-radius:9px;padding:13px 16px;font-size:13px;margin-bottom:23px}
+h2{font-size:20px;margin:28px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.panel{background:white;border:1px solid var(--line);border-radius:11px;padding:17px;min-width:0}
+.metric-label{font-size:12px;color:var(--muted);font-weight:700}
+.metric{font-size:31px;font-weight:800;margin:8px 0 2px;letter-spacing:-1px}
+.sub{font-size:12px;color:var(--muted)}
+.red{color:var(--red)}.amber{color:var(--amber)}.green{color:var(--green)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.bar-row{display:grid;grid-template-columns:130px 1fr 28px;gap:10px;align-items:center;margin:15px 0;font-size:13px}
+.bar{height:10px;background:#edf1f6;border-radius:20px;overflow:hidden}
+.fill{height:100%;border-radius:20px;background:var(--blue)}
+.fill.redfill{background:#b75b5b}.fill.amberfill{background:#c28b38}.fill.greenfill{background:#428667}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:12px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f2f5f9;color:#475772;font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+tr:last-child td{border-bottom:0}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:white}
+.status{font-size:11px;font-weight:800;padding:4px 8px;border-radius:20px;white-space:nowrap}
+.status.high{background:#faeaea;color:#a33c3c}
+.status.watch{background:#fff2dc;color:#946019}
+.status.ok{background:#e5f3eb;color:#286d4d}
+.card-note{font-size:12px;color:var(--muted);margin-top:12px}
+.kpi{font-size:24px;font-weight:800}
+footer{background:var(--navy);color:#d0dbea;padding:22px max(5%,calc((100% - 1220px)/2));font-size:12px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}}
+@media(max-width:480px){.grid{grid-template-columns:1fr 1fr}.metric{font-size:25px}.bar-row{grid-template-columns:105px 1fr 22px;font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Northstar Global Bank · Project 01 · Deliverable 06</div>
+<h1>Enterprise AI Governance Dashboard</h1>
+<p>Executive oversight of AI risk exposure, lifecycle compliance, model performance, fairness, security and control effectiveness.</p>
+<a class="back" href="../index.html">← Back to Project Overview</a>
+</header>
+<main>
+<div class="topline">
+<div><strong>Enterprise AI Governance Office</strong><br><small>Illustrative reporting snapshot · Reporting period: Q4 simulation</small></div>
+<small>Dashboard version 1.0 · Demonstration data</small>
+</div>
+<div class="disclaimer"><strong>Simulation notice:</strong> All metrics, counts and statuses on this page are fictional demonstration data. They do not represent actual bank operations, verified control performance or regulatory compliance.</div>
+
+<h2>01 · Executive risk snapshot</h2>
+<div class="grid">
+<div class="panel"><div class="metric-label">REGISTERED AI SYSTEMS</div><div class="metric">42</div><div class="sub">Enterprise inventory</div></div>
+<div class="panel"><div class="metric-label">CRITICAL-RISK SYSTEMS</div><div class="metric red">08</div><div class="sub">Enhanced oversight</div></div>
+<div class="panel"><div class="metric-label">OPEN HIGH / CRITICAL RISKS</div><div class="metric amber">07</div><div class="sub">Priority remediation</div></div>
+<div class="panel"><div class="metric-label">OVERDUE CRITICAL CONTROLS</div><div class="metric red">03</div><div class="sub">Escalation required</div></div>
+</div>
+
+<h2>02 · AI inventory and risk distribution</h2>
+<div class="split">
+<div class="panel">
+<strong>Systems by risk tier</strong>
+<div class="bar-row"><span>Critical</span><div class="bar"><div class="fill redfill" style="width:19%"></div></div><b>8</b></div>
+<div class="bar-row"><span>High</span><div class="bar"><div class="fill amberfill" style="width:31%"></div></div><b>13</b></div>
+<div class="bar-row"><span>Moderate</span><div class="bar"><div class="fill" style="width:40%"></div></div><b>17</b></div>
+<div class="bar-row"><span>Low</span><div class="bar"><div class="fill greenfill" style="width:10%"></div></div><b>4</b></div>
+<p class="card-note">Illustrative distribution: 42 registered systems.</p>
+</div>
+<div class="panel">
+<strong>Lifecycle approval status</strong>
+<div class="metric">36 / 42</div>
+<p>Systems shown as having completed required approval.</p>
+<div class="bar"><div class="fill greenfill" style="width:85.7%"></div></div>
+<p class="card-note">Six systems remain in an illustrative pending or conditional status. Production restrictions must follow the applicable approval rules.</p>
+</div>
+</div>
+
+<h2>03 · Model performance and fairness</h2>
+<div class="grid">
+<div class="panel"><div class="metric-label">PERFORMANCE WATCHLIST</div><div class="metric amber">03</div><div class="sub">Systems requiring review</div></div>
+<div class="panel"><div class="metric-label">FAIRNESS FINDINGS</div><div class="metric red">02</div><div class="sub">Open assessment findings</div></div>
+<div class="panel"><div class="metric-label">VALIDATION OVERDUE</div><div class="metric amber">01</div><div class="sub">Requires owner action</div></div>
+<div class="panel"><div class="metric-label">MONITORING COVERAGE</div><div class="metric">90%</div><div class="sub">Illustrative system coverage</div></div>
+</div>
+<div class="panel" style="margin-top:14px">
+<strong>Monitoring focus</strong>
+<p>Predictive performance · Input and concept drift · Fairness measures · False-positive and false-negative rates · GenAI factual accuracy · Human override trends.</p>
+<p class="card-note">Metrics and thresholds must be defined separately for each system and approved use case.</p>
+</div>
+
+<h2>04 · Security, privacy and incidents</h2>
+<div class="grid">
+<div class="panel"><div class="metric-label">OPEN AI INCIDENTS</div><div class="metric red">02</div><div class="sub">Illustrative open cases</div></div>
+<div class="panel"><div class="metric-label">DATA EXPOSURE ALERTS</div><div class="metric amber">01</div><div class="sub">Under investigation</div></div>
+<div class="panel"><div class="metric-label">SECURITY TEST FINDINGS</div><div class="metric">04</div><div class="sub">Open remediation items</div></div>
+<div class="panel"><div class="metric-label">UNAUTHORISED TOOL FLAGS</div><div class="metric">05</div><div class="sub">Requires assessment</div></div>
+</div>
+
+<h2>05 · Control effectiveness</h2>
+<div class="split">
+<div class="panel">
+<strong>Illustrative control testing results</strong>
+<div class="bar-row"><span>Effective</span><div class="bar"><div class="fill greenfill" style="width:75%"></div></div><b>75%</b></div>
+<div class="bar-row"><span>Partial</span><div class="bar"><div class="fill amberfill" style="width:17%"></div></div><b>17%</b></div>
+<div class="bar-row"><span>Ineffective</span><div class="bar"><div class="fill redfill" style="width:8%"></div></div><b>8%</b></div>
+<p class="card-note">Illustrative proportions of tested controls.</p>
+</div>
+<div class="panel">
+<strong>Remediation position</strong>
+<div class="metric">11</div>
+<p>Open remediation actions</p>
+<div class="kpi red">03 overdue</div>
+<p class="card-note">Each action requires an owner, target date, severity and closure evidence.</p>
+</div>
+</div>
+
+<h2>06 · Priority management attention</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Priority</th><th>Illustrative issue</th><th>Accountable function</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>01</td><td>Overdue critical AI control testing</td><td>AI System Owner / Control Owner</td><td><span class="status high">Escalate</span></td></tr>
+<tr><td>02</td><td>Fairness assessment finding</td><td>Model Risk Management</td><td><span class="status high">Review</span></td></tr>
+<tr><td>03</td><td>AI-related data exposure investigation</td><td>Information Security / Privacy</td><td><span class="status high">Investigate</span></td></tr>
+<tr><td>04</td><td>Model performance deterioration</td><td>Model Owner</td><td><span class="status watch">Monitor</span></td></tr>
+<tr><td>05</td><td>Pending lifecycle approvals</td><td>AI Governance Office</td><td><span class="status watch">Follow up</span></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>07 · Governance reporting cadence</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Audience</th><th>Cadence</th><th>Reporting focus</th></tr></thead>
+<tbody>
+<tr><td>AI System Owners</td><td>Continuous / monthly</td><td>Performance, incidents and operational controls</td></tr>
+<tr><td>AI Governance Office</td><td>Monthly</td><td>Inventory, risk exposure and remediation</td></tr>
+<tr><td>Model Risk Committee</td><td>Monthly / quarterly</td><td>Validation, drift and model risk</td></tr>
+<tr><td>Executive AI Governance Committee</td><td>Quarterly</td><td>Material risks, exceptions and enterprise trends</td></tr>
+<tr><td>Board Risk Committee</td><td>Quarterly or as required</td><td>Significant exposure and risk appetite</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>08 · Governance foundations</h2>
+<div class="panel">
+<strong>Reference alignment</strong>
+<p>NIST AI Risk Management Framework · ISO/IEC 42001 · OECD AI Principles · Applicable financial services, privacy, cybersecurity and AI regulatory requirements.</p>
+<p class="card-note">The dashboard is a static reporting prototype. It is not connected to enterprise systems. Metric definitions, thresholds and reporting data require institutional validation before operational use.</p>
+<a href="../index.html">← Return to Northstar Global Bank project</a>
+</div>
+</main>
+<footer>Northstar Global Bank · Illustrative AI Governance Consulting Case Study · Deliverable 06</footer>
+</body>
+</html>
