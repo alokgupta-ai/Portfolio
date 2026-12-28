@@ -1,7 +1,7 @@
 const el=id=>document.getElementById(id),show=(id,s)=>el(id).innerHTML=s,stats=pairs=>'<div class="stats">'+pairs.map(([s,v])=>'<div>'+s+'<b>'+v+'</b></div>').join('')+'</div>';
 function route(){let links=[...document.querySelectorAll('.tabs a')],active=links.find(x=>x.hash===location.hash)||links[0];for(let l of links){el(l.hash.slice(1)).hidden=l!==active;l.toggleAttribute('aria-current',l===active)}}
 window.onhashchange=route;route();
-const teams=['Credit','HR','Operations','Support'],regions=['India','Europe','Americas'],levels=['High','Moderate','Low'],states=['In review','Active','Paused'],rows=Array.from({length:148},(_,i)=>['AI-'+String(i+1).padStart(3,'0')+' · '+['Referral','Shortlisting','Forecast','Reply'][i%4],teams[i%4],regions[i*7%3],levels[(i*37+Math.floor(i/4)*3)%149<23?0:1+(i*17%7)%2],states[i%13===0?0:i%19===0?2:1],i%8===0?'Gap':'Pass']);
+const teams=['Credit','HR','Operations','Support'],regions=['India','Europe','Americas'],levels=['High','Moderate','Low'],states=['In review','Active','Paused'],rows=Array.from({length:148},(_,i)=>['AI-'+String(i+1).padStart(3,'0')+' · '+['Referral','Shortlisting','Forecast','Reply'][i%4],teams[i%4],regions[i*7%3],levels[(i*39)%148<23?0:1+(i*17%7)%2],states[i%13===0?0:i%19===0?2:1],i%8===0?'Gap':'Pass']);
 const select=(id,label,opts)=>'<label>'+label+'<select id="'+id+'">'+opts.map(x=>'<option>'+x+'</option>').join('')+'</select></label>';
 show('filters',[teams,regions,levels,states].map((a,i)=>select('filter'+i,['Team','Region','Risk','Status'][i],['All',...a])).join(''));
 let page=0,filtered;
