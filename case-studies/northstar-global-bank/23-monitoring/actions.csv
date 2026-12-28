@@ -1,0 +1,7 @@
+"ID","System","Result","Lead","Due day","Test"
+"NGB-01","Credit referral scoring","Failed","Head of Retail Credit","90","Recalculate incorrect referral rates for eligible applicants by permitted cohort. Escalate a gap above five percentage points for independent review."
+"NGB-07","Card fraud blocking","Failed","Director of Payments","90","Replay legitimate blocked transactions. Require a documented appeal path and reversible blocks."
+"NGB-10","Merchant category mapping","Pending","Director of Payments","89","Check merchant labels against verified merchant records. Escalate disputed classifications."
+"NGB-30","Staff survey themes","Pending","People Director","89","Test small-team outputs for identifiability. Suppress groups below the agreed reporting floor."
+"NGB-33","Code completion","Pending","Chief Information Officer","89","Scan generated changes and require peer approval. Reject unreviewed suggestions."
+"NGB-41","Adviser meeting summaries","Pending","Wealth Director","89","Reconcile preferences against confirmed meeting notes. Obtain adviser confirmation before updating profiles."

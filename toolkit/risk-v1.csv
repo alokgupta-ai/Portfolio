@@ -1,0 +1,3 @@
+﻿"Risk ID","Harm","Likelihood","Severity","Initial score","Control","Test","Residual likelihood","Residual severity","Residual score","Evidence status","Owner","Decision","Template credit and version"
+"R-01","Delayed referral","4","4","16","Daily queue review","Replay peak volume","2","4","8","Provisional pending test","Operations","Hold","Alok Gupta | AI Governance Toolkit | v1.0 | Fictional examples"
+"R-02","Wrong approval","3","5","15","Dual sign off","Inspect 50 approvals","1","5","5","50 passed SIM-22","Risk lead","Monitor weekly","Alok Gupta | AI Governance Toolkit | v1.0 | Fictional examples"

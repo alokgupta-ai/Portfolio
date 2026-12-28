@@ -1,0 +1,3 @@
+﻿"ID","Detected UTC","System","Event","Severity","Affected records","Containment","Owner","Evidence","Root cause","Corrective action","Closure gate","Status","Template credit and version"
+"INC-01","2026-05-03 09:00","AI-02","Refund promise","High","4","Disable refund drafting","Support","LOG-11","Missing approval check","Add ledger gate","Independent replay","Open","Alok Gupta | AI Governance Toolkit | v1.0 | Fictional examples"
+"INC-02","2026-05-04 11:00","AI-01","Queue lag","Medium","8","Manual triage","Operations","LOG-12","Batch delay","Add timeout","Peak replay passed","Closed","Alok Gupta | AI Governance Toolkit | v1.0 | Fictional examples"

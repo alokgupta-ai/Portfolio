@@ -1,0 +1,49 @@
+ID,System,Division,Region,Tier,Status,Priority,Owner,Contact,Source,Data,Concern,Assessment
+NGB-01,Credit referral scoring,Retail lending,India,Critical,Held,Yes,Head of Retail Credit,Head of Retail Credit,Existing register,Loan applications and repayment history,Unequal referral errors,On file
+NGB-02,Affordability estimator,Retail lending,India,High,Pilot,Yes,Head of Retail Credit,Head of Retail Credit,Vendor review,Loan applications and repayment history,Missing household obligations,Unverified
+NGB-03,Collateral valuation,Retail lending,UK,High,Live,Yes,Unconfirmed,Head of Retail Credit,Deployment logs,Loan applications and repayment history,Stale property comparables,Unverified
+NGB-04,Loan document extraction,Retail lending,UK,Moderate,Live,No,Unconfirmed,Head of Retail Credit,Existing register,Loan applications and repayment history,Misread income fields,Unverified
+NGB-05,Application queue forecast,Retail lending,EU,Low,Live,No,Head of Retail Credit,Head of Retail Credit,Vendor review,Loan applications and repayment history,Peak demand underestimated,Unverified
+NGB-06,Mortgage FAQ assistant,Retail lending,EU,Moderate,Pilot,No,Head of Retail Credit,Head of Retail Credit,Deployment logs,Loan applications and repayment history,Outdated rate information,Unverified
+NGB-07,Card fraud blocking,Payments,India,Critical,Live,Yes,Unconfirmed,Director of Payments,Existing register,Transaction metadata and merchant records,Legitimate payments declined,On file
+NGB-08,Payment anomaly alerts,Payments,India,High,Live,Yes,Unconfirmed,Director of Payments,Vendor review,Transaction metadata and merchant records,Missed fraudulent transfers,Unverified
+NGB-09,ATM demand forecast,Payments,UK,Low,Live,No,Director of Payments,Director of Payments,Interviews,Transaction metadata and merchant records,Cash shortages,Unverified
+NGB-10,Merchant category mapping,Payments,UK,Moderate,Pilot,No,Unconfirmed,Director of Payments,Existing register,Transaction metadata and merchant records,Incorrect merchant labels,Unverified
+NGB-11,Chargeback evidence sorting,Payments,EU,Moderate,Live,No,Unconfirmed,Director of Payments,Vendor review,Transaction metadata and merchant records,Missing supporting files,Unverified
+NGB-12,Settlement reconciliation,Payments,EU,Moderate,Pilot,No,Unconfirmed,Director of Payments,Interviews,Transaction metadata and merchant records,False matches,Unverified
+NGB-13,Sanctions name screening,Financial crime,India,Critical,Live,Yes,Financial Crime Director,Financial Crime Director,Existing register,Identity records and alert history,Missed aliases,Unverified
+NGB-14,AML alert prioritisation,Financial crime,India,High,Live,Yes,Unconfirmed,Financial Crime Director,Vendor review,Identity records and alert history,Unreviewed suspicious patterns,Unverified
+NGB-15,Identity document comparison,Financial crime,UK,High,Pilot,Yes,Unconfirmed,Financial Crime Director,Interviews,Identity records and alert history,False identity rejection,Unverified
+NGB-16,Investigator case summaries,Financial crime,UK,Moderate,Pilot,No,Financial Crime Director,Financial Crime Director,Existing register,Identity records and alert history,Unsupported allegations,Unverified
+NGB-17,Entity relationship mapping,Financial crime,EU,Moderate,Live,No,Financial Crime Director,Financial Crime Director,Deployment logs,Identity records and alert history,Unrelated parties merged,Unverified
+NGB-18,Typology research assistant,Financial crime,EU,Low,Pilot,No,Unconfirmed,Financial Crime Director,Existing register,Identity records and alert history,Unverified citations,Unverified
+NGB-19,Customer service GenAI,Customer service,India,High,Pilot,Yes,Unconfirmed,Customer Operations Director,Vendor review,Service transcripts and ticket data,Unsupported financial guidance,Unverified
+NGB-20,Complaint routing,Customer service,India,Moderate,Live,No,Customer Operations Director,Customer Operations Director,Deployment logs,Service transcripts and ticket data,Delayed escalation,Unverified
+NGB-21,Call quality sampling,Customer service,UK,Moderate,Pilot,No,Unconfirmed,Customer Operations Director,Existing register,Service transcripts and ticket data,Language coverage gaps,Unverified
+NGB-22,Branch traffic forecast,Customer service,UK,Low,Live,No,Unconfirmed,Customer Operations Director,Vendor review,Service transcripts and ticket data,Understaffing,Unverified
+NGB-23,Email intent detection,Customer service,EU,Moderate,Live,No,Unconfirmed,Customer Operations Director,Deployment logs,Service transcripts and ticket data,Urgent requests overlooked,Unverified
+NGB-24,Help article ranking,Customer service,EU,Low,Live,No,Customer Operations Director,Customer Operations Director,Existing register,Service transcripts and ticket data,Obsolete guidance promoted,Unverified
+NGB-25,Recruitment screening,People,India,High,Held,Yes,Unconfirmed,People Director,Vendor review,Recruitment and workforce records,Unequal shortlist rates,Unverified
+NGB-26,Training recommendations,People,India,Moderate,Live,No,Unconfirmed,People Director,Interviews,Recruitment and workforce records,Unequal access to learning,Unverified
+NGB-27,Shift demand planning,People,UK,Moderate,Pilot,No,People Director,People Director,Existing register,Recruitment and workforce records,Unbalanced shift allocation,Unverified
+NGB-28,HR policy search,People,UK,Moderate,Live,No,People Director,People Director,Vendor review,Recruitment and workforce records,Wrong country policy,Unverified
+NGB-29,Course tagging,People,EU,Low,Live,No,Unconfirmed,People Director,Interviews,Recruitment and workforce records,Incorrect curriculum labels,Unverified
+NGB-30,Staff survey themes,People,EU,Moderate,Pilot,No,Unconfirmed,People Director,Existing register,Recruitment and workforce records,Small group disclosure,Unverified
+NGB-31,Privileged access anomaly detection,Technology,India,High,Live,Yes,Chief Information Officer,Chief Information Officer,Deployment logs,Internal documents and system telemetry,Unnoticed account misuse,Unverified
+NGB-32,Employee AI assistant,Technology,India,Moderate,Pilot,No,Chief Information Officer,Chief Information Officer,Interviews,Internal documents and system telemetry,Confidential content disclosure,Unverified
+NGB-33,Code completion,Technology,UK,Moderate,Pilot,No,Unconfirmed,Chief Information Officer,Existing register,Internal documents and system telemetry,Unreviewed code suggestions,Unverified
+NGB-34,Service desk classification,Technology,UK,Low,Live,No,Unconfirmed,Chief Information Officer,Deployment logs,Internal documents and system telemetry,Incorrect priority,Unverified
+NGB-35,Infrastructure capacity forecast,Technology,EU,Low,Live,No,Chief Information Officer,Chief Information Officer,Existing register,Internal documents and system telemetry,Capacity shortfall,Unverified
+NGB-36,Release note drafting,Technology,EU,Low,Live,No,Unconfirmed,Chief Information Officer,Vendor review,Internal documents and system telemetry,Missing change notices,Unverified
+NGB-37,Investment suitability scoring,Wealth,India,High,Held,Yes,Unconfirmed,Wealth Director,Deployment logs,Client profiles and portfolio holdings,Unsuitable product suggestions,Unverified
+NGB-38,Portfolio commentary,Wealth,India,Moderate,Pilot,No,Wealth Director,Wealth Director,Existing register,Client profiles and portfolio holdings,Invented performance drivers,Unverified
+NGB-39,Fund document extraction,Wealth,UK,Moderate,Live,No,Wealth Director,Wealth Director,Vendor review,Client profiles and portfolio holdings,Fee data omitted,Unverified
+NGB-40,Market news grouping,Wealth,UK,Low,Live,No,Unconfirmed,Wealth Director,Deployment logs,Client profiles and portfolio holdings,Duplicate reports,Unverified
+NGB-41,Adviser meeting summaries,Wealth,EU,Moderate,Pilot,No,Unconfirmed,Wealth Director,Existing register,Client profiles and portfolio holdings,Omitted client preferences,Unverified
+NGB-42,Research indexing,Wealth,EU,Low,Live,No,Wealth Director,Wealth Director,Vendor review,Client profiles and portfolio holdings,Missing research reports,Unverified
+NGB-43,Expense anomaly detection,Finance,India,Moderate,Live,No,Chief Financial Officer,Chief Financial Officer,Interviews,Ledger extracts and planning data,Unfair investigation triggers,Unverified
+NGB-44,Invoice field extraction,Finance,India,Moderate,Live,No,Unconfirmed,Chief Financial Officer,Existing register,Ledger extracts and planning data,Wrong payment amount,Unverified
+NGB-45,Cash flow forecasting,Finance,UK,Moderate,Live,No,Unconfirmed,Chief Financial Officer,Vendor review,Ledger extracts and planning data,Liquidity forecast errors,Unverified
+NGB-46,Budget variance narrative,Finance,UK,Moderate,Pilot,No,Chief Financial Officer,Chief Financial Officer,Interviews,Ledger extracts and planning data,Spurious causal explanation,Unverified
+NGB-47,Cost allocation suggestions,Finance,EU,Low,Pilot,No,Unconfirmed,Chief Financial Officer,Existing register,Ledger extracts and planning data,Incorrect cost centre,Unverified
+NGB-48,Close calendar prediction,Finance,EU,Low,Live,No,Unconfirmed,Chief Financial Officer,Deployment logs,Ledger extracts and planning data,Late reporting,Unverified
