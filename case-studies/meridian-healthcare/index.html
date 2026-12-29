@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Meridian Healthcare · Alok Gupta</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7ef;color:#123735;font:17px/1.55 system-ui}main{max-width:1100px;margin:auto;padding:0 5% 45px}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}nav,footer{padding:22px 0;border-bottom:1px solid #bccdc6}a{color:inherit;text-underline-offset:5px}small,strong{font: bold 12px/1.6 monospace;letter-spacing:1.3px;text-transform:uppercase}header{padding:44px 0 24px}h1,h2{font:normal clamp(38px,5.4vw,68px)/1.04 Georgia;letter-spacing:-.04em;margin:16px 0}h2{font-size:34px}p{max-width:73ch;margin:12px 0}header p{font-size:19px}section{background:#103b39;color:#fafffa;border-radius:21px;padding:clamp(20px,4vw,42px)}section small,output{color:#acf0ca}button{background:transparent;border:1px solid #8aa9a4;color:white;font:inherit;font-size:14px;padding:9px 14px;border-radius:30px;cursor:pointer;margin:3px 0}button[aria-pressed=true]{background:#b9f4cd;color:#123735}button:focus-visible{outline:3px solid gold}.chart{margin:24px 0}.bar{background:#315652;border-radius:6px;margin:6px 0 16px}.bar i{display:block;background:#ffb794;height:13px;border-radius:6px}.bar:first-of-type i{background:#aff1c7}output{font:26px Georgia}section p{font-size:15px}article{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:28px 0;border-bottom:1px solid #bccdc6}details{padding:20px 0}summary{cursor:pointer;font-weight:bold}@media(max-width:660px){article{display:block}nav,footer{font-size:14px}.row{gap:6px}}
+</style><main><nav><b>Alok Gupta</b><a href="../../index.html#work">← Selected work</a></nav>
+<header><small>02 / Meridian Healthcare · Fictional case study</small>
+<h1>Which urgent referrals<br>did the AI miss?</h1>
+<p>The model caught 90% of urgent referrals. But it missed four times as many urgent cases among older adults. As AI governance lead in this simulation, I tested whether a second review could close that gap.</p></header>
+<section><div class="row"><small>01 / Referral audit · Synthetic data</small><div><button aria-pressed="true">AI alone</button> <button aria-pressed="false">AI + reviewer</button></div></div>
+<h2>Misses per 100 urgent referrals</h2>
+<div class="chart" aria-live="polite"></div>
+<p>Each bar runs from 0 to 20 misses. Both groups have 100 urgent referrals within a sample of 1,000 referrals.</p></section>
+<article><div><strong>What I changed</strong><h2>A second look at 130 referrals</h2><p>I compared the AI ranking with independent urgency labels. I then routed routine rankings with a conflicting priority flag from the referring team to a reviewer.</p><p>In the replay, reviewers caught 13 of the 20 misses. That cost 10 additional checks per recovered case. The model stayed the same.</p></div>
+<div><strong>My recommendation</strong><h2>Keep clinicians in charge</h2><p>The gap fell from 12 to 3 percentage points. Seven urgent cases still slipped through. I recommended a shadow pilot where AI scores stay hidden from the care team and existing decisions remain unchanged.</p><p>Before reconsidering launch, I would ask the clinical lead to examine all seven misses and test the workload on fresh referrals.</p></div></article>
+<details><summary>Audit evidence and decision criteria</summary><p>AI alone missed 4 of 100 urgent cases aged 18–64 and 16 of 100 aged 65+. Review recovered 2 and 11 respectively. The 130 reviews include 117 routine cases. These are constructed counts. They cannot establish safety or predict patient outcomes.</p><p>In this exercise the committee requires a gap of at most 5 percentage points and no group above 4% missed. The older group still misses 5%. These are illustrative gates only.</p><a href="01-referral-audit/index.html">Read the decision record →</a></details>
+<footer><small>Alok Gupta · Responsible AI</small><a href="../../index.html#work">Back to portfolio ↑</a></footer></main>
+<script>
+const buttons=document.querySelectorAll('button');
+function show(mode){
+const [a,b,n]=mode?[2,5,130]:[4,16,0];
+buttons.forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===mode)));
+document.querySelector('.chart').innerHTML=[a,b].map((x,i)=>'<div class="row"><b>'+['Ages 18–64','Ages 65+'][i]+'</b><b>'+x+'%</b></div><div class="bar"><i style="width:'+x*5+'%"></i></div>').join('')+'<output>'+ (a+b)+' misses · '+(b-a)+' pp gap</output><p>'+n+' extra reviews per 1,000 referrals · '+(mode?'Gap target met. Older group still exceeds the 4% limit.':'Both the gap and the older group’s miss rate exceed the limits.')+'</p>';
+}
+buttons.forEach((btn,i)=>btn.onclick=()=>show(i));show(0)
+</script></html>
