@@ -1,109 +1,94 @@
 %PDF-1.4
 1 0 obj
-<</Type/Catalog/Pages 2 0 R>>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<</Type/Pages/Kids[3 0 R 4 0 R]/Count 2>>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 5 0 R/F2 6 0 R>>>>/Contents 7 0 R>>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R /Annots [8 0 R 9 0 R 10 0 R] >>
 endobj
 4 0 obj
-<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 5 0 R/F2 6 0 R>>>>/Contents 8 0 R>>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold>>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
 endobj
 7 0 obj
-<</Length 3297>>
+<< /Length 4341 >>
 stream
-0.04 0.10 0.18 rg 0 717 595 125 re f
-0.78 0.65 0.42 rg 0 714 595 3 re f
-1 1 1 rg BT /F2 29 Tf 43 798 Td (Alok Gupta) Tj ET
-.92 .81 .60 rg BT /F2 11 Tf 43 774 Td (AI Governance Practitioner | AI Literacy & Adoption Specialist | Responsible AI) Tj ET
-1 1 1 rg BT /F1 10 Tf 43 751 Td (Bengaluru, India    /    +91 7503750829    /    alok.gupta344@gmail.com) Tj ET
-1 1 1 rg BT /F1 10 Tf 43 734 Td (linkedin.com/in/alokgupta344     /     github.com/alokgupta-ai     /     alokgupta-ai.github.io/Portfolio/) Tj ET
-.46 .33 .15 rg BT /F2 14 Tf 43 685 Td (Profile) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 664 Td (I have 10 years of experience in software testing and quality assurance across ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 648 Td (insurance, healthcare and pharmaceuticals as well as energy and utilities. In my ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 632 Td (independent AI governance projects, I turn frameworks into risk registers, impact ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 616 Td (assessments and human oversight workflows. ) Tj ET
-.46 .33 .15 rg BT /F2 14 Tf 43 583 Td (Senior Consultant  /  Capgemini, Bengaluru) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 562 Td (Lead a team of 6-10 professionals, mentor junior colleagues and coordinate test strategy ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 546 Td (across concurrent projects with international clients and cross-functional teams. ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 524 Td (Prioritise testing by business risk. Validate controls, maintain traceability and ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 508 Td (prepare evidence for audit and compliance reviews. ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 486 Td (Use generative AI in testing and everyday workflows. Support colleagues through ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 470 Td (awareness sessions, learning materials and discussions about responsible use. ) Tj ET
-.46 .33 .15 rg BT /F2 14 Tf 43 437 Td (Selected contributions) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 416 Td (Contributed to 6-10 projects across my career. My work has focused on reducing defects, ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 400 Td (improving processes and strengthening stakeholder communication. ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 378 Td (I estimate that AI and automation saved 10-20 hours per month across my own and team ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 362 Td (activities combined. My estimated productivity gain of 20-30% applies to the tasks I ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 346 Td (improved. ) Tj ET
-.46 .33 .15 rg BT /F2 14 Tf 43 313 Td (Professional background) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 292 Td (I began in software testing at Magna Infotech \(a Quess company\) on assignment at SAP ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 276 Td (Labs. At Capgemini I progressed from Senior Analyst to Senior Consultant, taking on team ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 260 Td (leadership and responsibility for test planning. ) Tj ET
-.46 .33 .15 rg BT /F2 14 Tf 43 227 Td (Delivery methods) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 206 Td (Agile / Scrum, DevOps, CI/CD, software testing life cycle and risk-based quality ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 190 Td (assurance. ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 30 Td (Professional experience     /     Alok Gupta     /     1 of 2) Tj ET
+BT 0.04 0.1 0.18 rg /F3 31 Tf 43 785 Td (Alok Gupta) Tj ET
+BT 0.04 0.1 0.18 rg /F2 13 Tf 43 761 Td (AI Governance Practitioner   /   AI Literacy & Adoption   /   Responsible AI) Tj ET
+BT 0.04 0.1 0.18 rg /F1 10 Tf 43 741 Td (Bengaluru, India     |     +91 7503750829     |     alok.gupta344@gmail.com) Tj ET
+BT 0.44 0.30 0.11 rg /F2 11 Tf 43 725 Td (LinkedIn) Tj ET
+0.44 0.30 0.11 RG 43 723 m 88 723 l S
+BT 0.44 0.30 0.11 rg /F2 11 Tf 143 725 Td (Portfolio) Tj ET
+0.44 0.30 0.11 RG 143 723 m 188 723 l S
+BT 0.44 0.30 0.11 rg /F2 11 Tf 243 725 Td (EthosSutra) Tj ET
+0.44 0.30 0.11 RG 243 723 m 303 723 l S
+0.75 0.61 0.37 RG 43 704 m 551 704 l S
+BT 0.44 0.30 0.11 rg /F2 10 Tf 43 692 Td (PROFILE) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 672 Td (I bring 10 years of software quality assurance experience to independent AI governance projects.) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 656 Td (I test whether controls work, document who can intervene and identify evidence needed for release.) Tj ET
+0.75 0.61 0.37 RG 43 642 m 551 642 l S
+BT 0.44 0.30 0.11 rg /F2 10 Tf 43 630 Td (PROFESSIONAL EXPERIENCE) Tj ET
+BT 0.04 0.1 0.18 rg /F2 13 Tf 43 610 Td (Senior Consultant   /   Capgemini, Bengaluru) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 594 Td (Lead a team of 6-10 people across concurrent projects. Coordinate risk-based testing with international) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 578 Td (clients, trace requirements to test evidence and prepare records for audit and compliance reviews.) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 556 Td (Introduced AI-assisted workflows and shared responsible use guidance with colleagues. I estimate) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 540 Td (combined savings of 10-20 hours per month across my own work and team activities.) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 518 Td (Progressed from Senior Analyst to Senior Consultant at Capgemini after a testing assignment at SAP) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 502 Td (Labs through Magna Infotech. Sector experience spans insurance, healthcare, pharma and utilities.) Tj ET
+0.75 0.61 0.37 RG 43 488 m 551 488 l S
+BT 0.44 0.30 0.11 rg /F2 10 Tf 43 476 Td (INDEPENDENT AI GOVERNANCE WORK) Tj ET
+BT 0.04 0.1 0.18 rg /F2 12 Tf 43 456 Td (Northstar Global Bank   /   Enterprise governance simulation) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 440 Td (Designed a 90-day programme across eight divisions. Reconciled 17 registered systems with 31 found) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 424 Td (during discovery. Connected all 48 to risk assessments, approval responsibilities and monitoring.) Tj ET
+BT 0.04 0.1 0.18 rg /F2 12 Tf 43 400 Td (Meridian Healthcare   /   Deployment assessment simulation) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 384 Td (Tested human review on 1,000 synthetic referrals. Missed urgent cases fell from 20 to 7 with 130 extra) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 368 Td (checks. Recommended a hold because the older group still missed 5% of urgent cases against a 4% limit.) Tj ET
+BT 0.04 0.1 0.18 rg /F2 12 Tf 43 344 Td (EthosSutra   /   Practical AI Governance) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 328 Td (Created templates for system registration, risk ownership and control evidence. Released six phases) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 312 Td (covering strategy through validation and assurance.) Tj ET
+0.75 0.61 0.37 RG 43 298 m 551 298 l S
+BT 0.44 0.30 0.11 rg /F2 10 Tf 43 286 Td (FRAMEWORKS & PRACTICE) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 266 Td (Independent projects use NIST AI RMF, ISO/IEC 42001 and the EU AI Act as governance references.) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 250 Td (Professional methods include Agile, Scrum, CI/CD, control testing and requirements traceability.) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 228 Td (I write AI Governance In Action and AI Governance in Practice on LinkedIn. I discussed governance) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 212 Td (workflows and adoption with Infrarails AI Labs and ReguLattice.) Tj ET
+0.75 0.61 0.37 RG 43 198 m 551 198 l S
+BT 0.44 0.30 0.11 rg /F2 10 Tf 43 186 Td (EDUCATION) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 166 Td (PGDM in Accounting and Finance   /   Symbiosis Institute of Business Management, Pune) Tj ET
+BT 0.04 0.1 0.18 rg /F1 11 Tf 43 150 Td (Bachelor\047s Degree in Computer Science   /   Staffordshire University) Tj ET
 endstream
 endobj
 8 0 obj
-<</Length 3329>>
-stream
-0.04 0.10 0.18 rg 0 717 595 125 re f
-0.78 0.65 0.42 rg 0 714 595 3 re f
-1 1 1 rg BT /F2 29 Tf 43 798 Td (Alok Gupta) Tj ET
-.92 .81 .60 rg BT /F2 11 Tf 43 774 Td (AI Governance Practitioner | AI Literacy & Adoption Specialist | Responsible AI) Tj ET
-1 1 1 rg BT /F1 10 Tf 43 751 Td (Bengaluru, India    /    +91 7503750829    /    alok.gupta344@gmail.com) Tj ET
-1 1 1 rg BT /F1 10 Tf 43 734 Td (linkedin.com/in/alokgupta344     /     github.com/alokgupta-ai     /     alokgupta-ai.github.io/Portfolio/) Tj ET
-.46 .33 .15 rg BT /F2 14 Tf 43 685 Td (Independent work  /  Northstar Global Bank) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 664 Td (Banking simulation | Enterprise governance ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 642 Td (Designed a 90-day programme across eight divisions. Reconciled 17 registered systems ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 626 Td (with 31 additional systems found through discovery. Linked the resulting inventory to ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 610 Td (risk assessments, approval responsibilities and monitoring for all 48 fictional systems. ) Tj ET
-.46 .33 .15 rg BT /F2 14 Tf 43 577 Td (Meridian Healthcare) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 556 Td (Healthcare simulation | AI assurance ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 534 Td (Compared missed urgent cases across age groups in 1,000 synthetic referrals. A second ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 518 Td (review reduced misses from 20 to 7 at a cost of 130 additional checks. Recommended ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 502 Td (holding deployment because one group still exceeded the simulated 4% limit. ) Tj ET
-.46 .33 .15 rg BT /F2 14 Tf 43 469 Td (EthosSutra and practitioner engagement) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 448 Td (Built an independent AI governance implementation framework with templates for recording ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 432 Td (risks, ownership and controls. Discussed governance technology and adoption challenges ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 416 Td (with Infrarails AI Labs and ReguLattice. ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 394 Td (Write AI Governance In Action and AI Governance in Practice on LinkedIn. Develop ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 378 Td (practical learning guides for people entering the field. ) Tj ET
-.46 .33 .15 rg BT /F2 14 Tf 43 345 Td (Frameworks and tools) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 324 Td (Independent practice: NIST AI RMF, ISO/IEC 42001, EU AI Act, Microsoft Responsible AI ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 308 Td (Standard and Indian AI governance guidance. ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 286 Td (Explored Credo AI, OneTrust, Microsoft Purview and Holistic AI through a mix of trials, ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 270 Td (demonstrations and research. Productivity tools include ChatGPT, Claude and Microsoft ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 254 Td (Copilot. ) Tj ET
-.46 .33 .15 rg BT /F2 14 Tf 43 221 Td (Education) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 200 Td (PGDM in Accounting and Finance | Symbiosis Institute of Business Management, Pune ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 178 Td (Bachelor's Degree in Computer Science | Staffordshire University ) Tj ET
-.07 .14 .24 rg BT /F1 11 Tf 43 30 Td (Independent projects and education     /     Alok Gupta     /     2 of 2) Tj ET
-endstream
+<< /Type /Annot /Subtype /Link /Rect [42 721 108 737] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/alokgupta344/) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [142 721 208 737] /Border [0 0 0] /A << /S /URI /URI (https://alokgupta-ai.github.io/Portfolio/) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [242 721 308 737] /Border [0 0 0] /A << /S /URI /URI (https://github.com/EthosSutra/EthosSutra-Practical-AI-Governance) >> >>
 endobj
 xref
-0 9
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
-0000000054 00000 n 
-0000000111 00000 n 
-0000000232 00000 n 
-0000000353 00000 n 
-0000000416 00000 n 
-0000000484 00000 n 
-0000003830 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000290 00000 n 
+0000000360 00000 n 
+0000000435 00000 n 
+0000000506 00000 n 
+0000004898 00000 n 
+0000005052 00000 n 
+0000005207 00000 n 
 trailer
-<</Root 1 0 R/Size 9>>
+<< /Size 11 /Root 1 0 R >>
 startxref
-7208
+5386
 %%EOF
